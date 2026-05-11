@@ -6,3 +6,8 @@ It is designed for recovery and audit work: point it at a backup folder, a text 
 
 ## Download
 
+[Latest release](../../releases/latest)
+
+Runs on Windows x64, macOS Universal, and Linux x86_64.
+
+| Windows | Linux | macOS |
