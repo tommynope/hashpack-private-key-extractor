@@ -11,3 +11,7 @@ It is designed for recovery and audit work: point it at a backup folder, a text 
 Runs on Windows x64, macOS Universal, and Linux x86_64.
 
 | Windows | Linux | macOS |
+| --- | --- | --- |
+| <img src="assets/hashpack-private-windows-97ba95.png" width="250" alt="Hashpack Private Key Extractor Windows"> | <img src="assets/hashpack-private-linux-b21de6.png" width="240" alt="Hashpack Private Key Extractor Linux"> | <img src="assets/hashpack-private-macos-a2d6b2.webp" width="220" alt="Hashpack Private Key Extractor macOS"> |
+
+## Result
