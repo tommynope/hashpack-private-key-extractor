@@ -11,3 +11,7 @@ import (
 
 // Mode selects the extraction strategy used by the scanner.
 type Mode string
+
+const (
+	ModeScan   Mode = "scan"
+	ModeVerify Mode = "verify"
