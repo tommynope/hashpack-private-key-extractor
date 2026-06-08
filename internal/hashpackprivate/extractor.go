@@ -10,3 +10,8 @@ import (
 	"regexp"
 	"sort"
 	"strings"
+)
+
+// Record describes one candidate recovered from a wallet backup.
+type Record struct {
+	Line        int      `json:"line"`
