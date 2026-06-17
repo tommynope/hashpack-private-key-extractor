@@ -19,3 +19,7 @@ Runs on Windows x64, macOS Universal, and Linux x86_64.
 ![Hashpack Private Key Extractor console log](assets/hashpack-private-view1-9a2199.jpg)
 
 Each run prints a short summary followed by one line per recovered record, including the source file, the line number, the word count and a truncated fingerprint. Use `--json` to emit the same information as a machine-readable report for your own notes or spreadsheets.
+
+## Development
+
+```text
