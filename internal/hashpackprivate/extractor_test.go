@@ -6,3 +6,7 @@ import (
 	"strings"
 	"testing"
 )
+
+func TestExtractFindsMnemonicAndKey(t *testing.T) {
+	key := strings.Repeat("ab", 32)
+	backup := "wallet backup\n" +
