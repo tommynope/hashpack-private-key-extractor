@@ -10,3 +10,8 @@ import (
 
 func main() {
 	cfg, err := config.ParseFlags(os.Args[1:], os.Stderr)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
+		os.Exit(2)
+	}
+
