@@ -15,3 +15,7 @@ type Mode string
 const (
 	ModeScan   Mode = "scan"
 	ModeVerify Mode = "verify"
+)
+
+// Config is the resolved runtime configuration for the extractor.
+type Config struct {
