@@ -15,3 +15,7 @@ func main() {
 		os.Exit(2)
 	}
 
+	report, err := hashpackprivate.ExtractFile(cfg.InputPath, cfg.MinWords, cfg.IncludeKeys)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
+		os.Exit(1)
