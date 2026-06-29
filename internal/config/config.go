@@ -19,3 +19,7 @@ const (
 
 // Config is the resolved runtime configuration for the extractor.
 type Config struct {
+	InputPath   string
+	OutputPath  string
+	Mode        Mode
+	MinWords    int
