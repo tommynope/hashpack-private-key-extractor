@@ -19,3 +19,7 @@ func main() {
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
 		os.Exit(1)
+	}
+
+	if cfg.Mode == config.ModeVerify {
+		valid := 0
