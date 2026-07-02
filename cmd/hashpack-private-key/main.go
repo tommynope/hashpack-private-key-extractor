@@ -23,3 +23,7 @@ func main() {
 
 	if cfg.Mode == config.ModeVerify {
 		valid := 0
+		for _, record := range report.Records {
+			if record.ChecksumOK {
+				valid++
+			}
