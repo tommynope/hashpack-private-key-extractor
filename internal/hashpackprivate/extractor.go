@@ -15,3 +15,7 @@ import (
 // Record describes one candidate recovered from a wallet backup.
 type Record struct {
 	Line        int      `json:"line"`
+	Kind        string   `json:"kind"`
+	Words       int      `json:"words,omitempty"`
+	ChecksumOK  bool     `json:"checksum_ok"`
+	Fingerprint string   `json:"fingerprint"`
