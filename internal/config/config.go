@@ -23,3 +23,8 @@ type Config struct {
 	OutputPath  string
 	Mode        Mode
 	MinWords    int
+	Batch       bool
+	IncludeKeys bool
+}
+
+// Default returns the baseline configuration.
