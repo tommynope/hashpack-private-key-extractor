@@ -27,3 +27,7 @@ func main() {
 			if record.ChecksumOK {
 				valid++
 			}
+		}
+		fmt.Printf("scanned=%d found=%d valid=%d\n", report.Scanned, len(report.Records), valid)
+		return
+	}
