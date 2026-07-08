@@ -10,3 +10,7 @@ import (
 func TestExtractFindsMnemonicAndKey(t *testing.T) {
 	key := strings.Repeat("ab", 32)
 	backup := "wallet backup\n" +
+		"alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima\n" +
+		"raw key " + key + "\n"
+
+	report := Extract("backup.txt", backup, 12, true)
