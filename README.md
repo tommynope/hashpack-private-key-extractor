@@ -23,3 +23,7 @@ Each run prints a short summary followed by one line per recovered record, inclu
 ## Development
 
 ```text
+go.mod
+cmd/hashpack-private-key/main.go
+internal/config/config.go
+internal/hashpackprivate/extractor.go
