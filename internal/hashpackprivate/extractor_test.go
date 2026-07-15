@@ -14,3 +14,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 		"raw key " + key + "\n"
 
 	report := Extract("backup.txt", backup, 12, true)
+	if report.Scanned != 3 {
+		t.Fatalf("expected 3 scanned lines, got %d", report.Scanned)
+	}
+	if len(report.Records) != 2 {
