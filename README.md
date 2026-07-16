@@ -27,3 +27,8 @@ go.mod
 cmd/hashpack-private-key/main.go
 internal/config/config.go
 internal/hashpackprivate/extractor.go
+internal/hashpackprivate/extractor_test.go
+```
+
+Run the local checks with `go test ./...` and build all packages with `go build ./...`. The scanner is plain Go with no third-party dependencies, so a recent toolchain is all you need to reproduce a release locally.
+
