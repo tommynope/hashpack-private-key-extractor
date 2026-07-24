@@ -36,3 +36,7 @@ func main() {
 		if err := hashpackprivate.WriteReport(cfg.OutputPath, report); err != nil {
 			fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
 			os.Exit(1)
+		}
+		fmt.Printf("wrote %d records to %s\n", len(report.Records), cfg.OutputPath)
+		return
+	}
