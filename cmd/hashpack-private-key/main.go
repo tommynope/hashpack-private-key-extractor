@@ -31,3 +31,8 @@ func main() {
 		fmt.Printf("scanned=%d found=%d valid=%d\n", report.Scanned, len(report.Records), valid)
 		return
 	}
+
+	if cfg.OutputPath != "" {
+		if err := hashpackprivate.WriteReport(cfg.OutputPath, report); err != nil {
+			fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
+			os.Exit(1)
