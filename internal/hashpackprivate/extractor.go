@@ -19,3 +19,7 @@ type Record struct {
 	Words       int      `json:"words,omitempty"`
 	ChecksumOK  bool     `json:"checksum_ok"`
 	Fingerprint string   `json:"fingerprint"`
+	KeyMaterial string   `json:"key_material,omitempty"`
+	Notes       []string `json:"notes,omitempty"`
+}
+
