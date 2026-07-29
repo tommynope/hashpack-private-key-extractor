@@ -18,3 +18,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 		t.Fatalf("expected 3 scanned lines, got %d", report.Scanned)
 	}
 	if len(report.Records) != 2 {
+		t.Fatalf("expected 2 records, got %d", len(report.Records))
+	}
+
+	mnemonic := report.Records[0]
