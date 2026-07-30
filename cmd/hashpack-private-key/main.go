@@ -40,3 +40,7 @@ func main() {
 		fmt.Printf("wrote %d records to %s\n", len(report.Records), cfg.OutputPath)
 		return
 	}
+
+	payload, err := hashpackprivate.Encode(report)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
