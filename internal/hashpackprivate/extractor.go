@@ -23,3 +23,7 @@ type Record struct {
 	Notes       []string `json:"notes,omitempty"`
 }
 
+// Report is the aggregate result of a scan.
+type Report struct {
+	Source  string   `json:"source"`
+	Scanned int      `json:"scanned"`
