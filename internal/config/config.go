@@ -28,3 +28,7 @@ type Config struct {
 }
 
 // Default returns the baseline configuration.
+func Default() Config {
+	return Config{
+		Mode:        ModeScan,
+		MinWords:    12,
