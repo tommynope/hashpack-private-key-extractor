@@ -27,3 +27,7 @@ type Record struct {
 type Report struct {
 	Source  string   `json:"source"`
 	Scanned int      `json:"scanned"`
+	Records []Record `json:"records"`
+}
+
+var (
