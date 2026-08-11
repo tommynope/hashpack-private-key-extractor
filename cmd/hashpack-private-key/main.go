@@ -44,3 +44,7 @@ func main() {
 	payload, err := hashpackprivate.Encode(report)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "hashpack-private-key: %v\n", err)
+		os.Exit(1)
+	}
+	fmt.Print(string(payload))
+}
