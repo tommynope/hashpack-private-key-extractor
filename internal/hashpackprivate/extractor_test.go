@@ -22,3 +22,8 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 	}
 
 	mnemonic := report.Records[0]
+	if mnemonic.Kind != "mnemonic" || mnemonic.Words != 12 || !mnemonic.ChecksumOK {
+		t.Fatalf("unexpected mnemonic record: %+v", mnemonic)
+	}
+	if mnemonic.KeyMaterial == "" {
+		t.Fatal("expected key material to be included")
