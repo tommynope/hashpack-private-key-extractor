@@ -27,3 +27,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 	}
 	if mnemonic.KeyMaterial == "" {
 		t.Fatal("expected key material to be included")
+	}
+
+	keyRecord := report.Records[1]
+	if keyRecord.Kind != "key-256" || keyRecord.KeyMaterial != key {
