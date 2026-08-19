@@ -31,3 +31,7 @@ type Report struct {
 }
 
 var (
+	mnemonicPattern = regexp.MustCompile(`(?i)\b(?:[a-z]{3,12}\s+){11,23}[a-z]{3,12}\b`)
+	keyPattern      = regexp.MustCompile(`(?i)\b(?:[0-9a-f]{64}|[0-9a-f]{128}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\b`)
+)
+
