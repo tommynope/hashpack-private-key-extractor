@@ -32,3 +32,7 @@ func Default() Config {
 	return Config{
 		Mode:        ModeScan,
 		MinWords:    12,
+		Batch:       true,
+		IncludeKeys: true,
+	}
+}
