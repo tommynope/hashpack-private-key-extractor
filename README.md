@@ -36,3 +36,7 @@ Run the local checks with `go test ./...` and build all packages with `go build 
 <summary>Extra output</summary>
 
 The JSON report includes the scanned line count, recovered records, checksum status and key fingerprints.
+
+</details>
+
+MIT licensed. See [LICENSE](LICENSE).
