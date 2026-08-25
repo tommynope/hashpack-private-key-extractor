@@ -31,3 +31,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 
 	keyRecord := report.Records[1]
 	if keyRecord.Kind != "key-256" || keyRecord.KeyMaterial != key {
+		t.Fatalf("unexpected key record: %+v", keyRecord)
+	}
+
+	wantSum := sha256.Sum256([]byte(key))
