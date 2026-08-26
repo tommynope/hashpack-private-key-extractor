@@ -35,3 +35,7 @@ var (
 	keyPattern      = regexp.MustCompile(`(?i)\b(?:[0-9a-f]{64}|[0-9a-f]{128}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\b`)
 )
 
+// Extract scans backup text and returns normalized candidate records.
+func Extract(source, text string, minWords int, includeKeys bool) Report {
+	report := Report{Source: source, Records: []Record{}}
+	if minWords <= 0 {
