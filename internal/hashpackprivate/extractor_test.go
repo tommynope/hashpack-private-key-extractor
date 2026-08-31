@@ -35,3 +35,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 	}
 
 	wantSum := sha256.Sum256([]byte(key))
+	wantFingerprint := hex.EncodeToString(wantSum[:8])
+	if keyRecord.Fingerprint != wantFingerprint {
+		t.Fatalf("fingerprint mismatch: got %s want %s", keyRecord.Fingerprint, wantFingerprint)
+	}
