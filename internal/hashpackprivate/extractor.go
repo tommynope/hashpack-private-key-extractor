@@ -39,3 +39,7 @@ var (
 func Extract(source, text string, minWords int, includeKeys bool) Report {
 	report := Report{Source: source, Records: []Record{}}
 	if minWords <= 0 {
+		minWords = 12
+	}
+
+	lines := strings.Split(strings.ReplaceAll(text, "\r\n", "\n"), "\n")
