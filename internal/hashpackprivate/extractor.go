@@ -43,3 +43,8 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 	}
 
 	lines := strings.Split(strings.ReplaceAll(text, "\r\n", "\n"), "\n")
+	for index, raw := range lines {
+		line := strings.TrimSpace(raw)
+		if line == "" {
+			continue
+		}
