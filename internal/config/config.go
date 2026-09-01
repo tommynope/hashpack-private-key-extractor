@@ -36,3 +36,7 @@ func Default() Config {
 		IncludeKeys: true,
 	}
 }
+
+// ParseFlags reads command line arguments into a Config.
+func ParseFlags(args []string, stderr io.Writer) (Config, error) {
+	cfg := Default()
