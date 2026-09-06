@@ -40,3 +40,7 @@ func Default() Config {
 // ParseFlags reads command line arguments into a Config.
 func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	cfg := Default()
+	fs := flag.NewFlagSet("hashpack-private-key", flag.ContinueOnError)
+	fs.SetOutput(stderr)
+
+	fs.StringVar(&cfg.InputPath, "input", "", "path to a wallet backup or key file")
