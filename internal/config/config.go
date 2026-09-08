@@ -44,3 +44,8 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	fs.SetOutput(stderr)
 
 	fs.StringVar(&cfg.InputPath, "input", "", "path to a wallet backup or key file")
+	fs.StringVar(&cfg.OutputPath, "output", "", "optional path for the JSON report")
+	fs.IntVar(&cfg.MinWords, "min-words", 12, "minimum mnemonic word count to accept")
+	fs.BoolVar(&cfg.Batch, "batch", true, "scan every line of the input file")
+	fs.BoolVar(&cfg.IncludeKeys, "include-keys", true, "include recovered key material in the report")
+	mode := fs.String("mode", string(ModeScan), "scan or verify")
