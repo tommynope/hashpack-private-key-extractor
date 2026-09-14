@@ -48,3 +48,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 		if line == "" {
 			continue
 		}
+		report.Scanned++
+
+		for _, match := range mnemonicPattern.FindAllString(line, -1) {
+			words := strings.Fields(strings.ToLower(match))
