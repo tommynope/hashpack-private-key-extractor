@@ -52,3 +52,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 
 		for _, match := range mnemonicPattern.FindAllString(line, -1) {
 			words := strings.Fields(strings.ToLower(match))
+			if len(words) < minWords || len(words) > 24 {
+				continue
+			}
+			ok, note := validateMnemonic(words)
