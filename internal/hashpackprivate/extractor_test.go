@@ -39,3 +39,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 	if keyRecord.Fingerprint != wantFingerprint {
 		t.Fatalf("fingerprint mismatch: got %s want %s", keyRecord.Fingerprint, wantFingerprint)
 	}
+}
+
+func TestExtractHonorsMinimumWordsAndRedaction(t *testing.T) {
+	backup := "short phrase alpha bravo charlie delta echo foxtrot golf hotel india juliet\n"
