@@ -56,3 +56,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				continue
 			}
 			ok, note := validateMnemonic(words)
+			record := Record{
+				Line:        index + 1,
+				Kind:        "mnemonic",
+				Words:       len(words),
