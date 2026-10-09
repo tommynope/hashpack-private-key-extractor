@@ -60,3 +60,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				Line:        index + 1,
 				Kind:        "mnemonic",
 				Words:       len(words),
+				ChecksumOK:  ok,
+				Fingerprint: fingerprint(strings.Join(words, " ")),
+				Notes:       []string{note},
+			}
