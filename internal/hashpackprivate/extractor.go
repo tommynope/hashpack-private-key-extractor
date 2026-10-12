@@ -64,3 +64,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				Fingerprint: fingerprint(strings.Join(words, " ")),
 				Notes:       []string{note},
 			}
+			if includeKeys {
+				record.KeyMaterial = strings.Join(words, " ")
+			}
+			report.Records = append(report.Records, record)
