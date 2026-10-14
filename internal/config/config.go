@@ -49,3 +49,7 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	fs.BoolVar(&cfg.Batch, "batch", true, "scan every line of the input file")
 	fs.BoolVar(&cfg.IncludeKeys, "include-keys", true, "include recovered key material in the report")
 	mode := fs.String("mode", string(ModeScan), "scan or verify")
+
+	if err := fs.Parse(args); err != nil {
+		return Config{}, err
+	}
