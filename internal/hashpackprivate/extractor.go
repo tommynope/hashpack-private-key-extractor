@@ -68,3 +68,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				record.KeyMaterial = strings.Join(words, " ")
 			}
 			report.Records = append(report.Records, record)
+		}
+
+		for _, match := range keyPattern.FindAllString(strings.ToLower(line), -1) {
+			record := Record{
