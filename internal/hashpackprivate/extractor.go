@@ -72,3 +72,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 
 		for _, match := range keyPattern.FindAllString(strings.ToLower(line), -1) {
 			record := Record{
+				Line:        index + 1,
+				Kind:        classifyKey(match),
+				ChecksumOK:  true,
+				Fingerprint: fingerprint(match),
