@@ -43,3 +43,7 @@ func TestExtractFindsMnemonicAndKey(t *testing.T) {
 
 func TestExtractHonorsMinimumWordsAndRedaction(t *testing.T) {
 	backup := "short phrase alpha bravo charlie delta echo foxtrot golf hotel india juliet\n"
+	report := Extract("backup.txt", backup, 12, false)
+	if len(report.Records) != 1 {
+		t.Fatalf("expected one record, got %d", len(report.Records))
+	}
