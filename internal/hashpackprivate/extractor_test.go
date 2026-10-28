@@ -47,3 +47,7 @@ func TestExtractHonorsMinimumWordsAndRedaction(t *testing.T) {
 	if len(report.Records) != 1 {
 		t.Fatalf("expected one record, got %d", len(report.Records))
 	}
+	if report.Records[0].KeyMaterial != "" {
+		t.Fatal("key material should be omitted when includeKeys is false")
+	}
+}
