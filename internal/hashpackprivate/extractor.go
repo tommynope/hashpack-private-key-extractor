@@ -76,3 +76,8 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				Kind:        classifyKey(match),
 				ChecksumOK:  true,
 				Fingerprint: fingerprint(match),
+			}
+			if includeKeys {
+				record.KeyMaterial = match
+			}
+			report.Records = append(report.Records, record)
