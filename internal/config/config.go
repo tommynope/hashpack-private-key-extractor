@@ -53,3 +53,7 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	if err := fs.Parse(args); err != nil {
 		return Config{}, err
 	}
+
+	switch Mode(strings.ToLower(*mode)) {
+	case ModeScan:
+		cfg.Mode = ModeScan
