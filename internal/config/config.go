@@ -57,3 +57,7 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	switch Mode(strings.ToLower(*mode)) {
 	case ModeScan:
 		cfg.Mode = ModeScan
+	case ModeVerify:
+		cfg.Mode = ModeVerify
+	default:
+		return Config{}, fmt.Errorf("unsupported mode %q", *mode)
