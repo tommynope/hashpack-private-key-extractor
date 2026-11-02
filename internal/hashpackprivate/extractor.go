@@ -81,3 +81,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 				record.KeyMaterial = match
 			}
 			report.Records = append(report.Records, record)
+		}
+	}
+
+	sort.SliceStable(report.Records, func(i, j int) bool {
