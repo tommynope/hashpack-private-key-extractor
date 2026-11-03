@@ -85,3 +85,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 	}
 
 	sort.SliceStable(report.Records, func(i, j int) bool {
+		if report.Records[i].Line == report.Records[j].Line {
+			return report.Records[i].Kind < report.Records[j].Kind
+		}
+		return report.Records[i].Line < report.Records[j].Line
