@@ -61,3 +61,8 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 		cfg.Mode = ModeVerify
 	default:
 		return Config{}, fmt.Errorf("unsupported mode %q", *mode)
+	}
+
+	if cfg.MinWords < 12 || cfg.MinWords > 24 {
+		return Config{}, errors.New("min-words must be between 12 and 24")
+	}
