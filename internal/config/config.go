@@ -66,3 +66,7 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 	if cfg.MinWords < 12 || cfg.MinWords > 24 {
 		return Config{}, errors.New("min-words must be between 12 and 24")
 	}
+	if cfg.InputPath == "" {
+		cfg.InputPath = os.Getenv("HASHPACK_INPUT")
+	}
+	if cfg.InputPath == "" {
