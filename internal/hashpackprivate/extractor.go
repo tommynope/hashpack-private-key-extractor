@@ -89,3 +89,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 			return report.Records[i].Kind < report.Records[j].Kind
 		}
 		return report.Records[i].Line < report.Records[j].Line
+	})
+	return report
+}
+
