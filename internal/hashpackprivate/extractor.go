@@ -93,3 +93,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 	return report
 }
 
+// ExtractFile reads a backup file from disk and scans it.
+func ExtractFile(path string, minWords int, includeKeys bool) (Report, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {
