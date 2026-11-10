@@ -70,3 +70,7 @@ func ParseFlags(args []string, stderr io.Writer) (Config, error) {
 		cfg.InputPath = os.Getenv("HASHPACK_INPUT")
 	}
 	if cfg.InputPath == "" {
+		return Config{}, errors.New("an input path is required")
+	}
+	return cfg, nil
+}
