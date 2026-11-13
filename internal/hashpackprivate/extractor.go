@@ -97,3 +97,7 @@ func Extract(source, text string, minWords int, includeKeys bool) Report {
 func ExtractFile(path string, minWords int, includeKeys bool) (Report, error) {
 	data, err := os.ReadFile(path)
 	if err != nil {
+		return Report{}, fmt.Errorf("read input: %w", err)
+	}
+	return Extract(path, string(data), minWords, includeKeys), nil
+}
