@@ -101,3 +101,7 @@ func ExtractFile(path string, minWords int, includeKeys bool) (Report, error) {
 	}
 	return Extract(path, string(data), minWords, includeKeys), nil
 }
+
+// Encode renders a report as indented JSON.
+func Encode(report Report) ([]byte, error) {
+	payload, err := json.MarshalIndent(report, "", "  ")
