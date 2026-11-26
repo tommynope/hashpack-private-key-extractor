@@ -110,3 +110,7 @@ func Encode(report Report) ([]byte, error) {
 	}
 	return append(payload, '\n'), nil
 }
+
+// WriteReport stores the JSON report at the requested path.
+func WriteReport(path string, report Report) error {
+	if path == "" {
