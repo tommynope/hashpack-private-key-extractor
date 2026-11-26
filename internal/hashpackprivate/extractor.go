@@ -114,3 +114,7 @@ func Encode(report Report) ([]byte, error) {
 // WriteReport stores the JSON report at the requested path.
 func WriteReport(path string, report Report) error {
 	if path == "" {
+		return errors.New("output path is empty")
+	}
+	payload, err := Encode(report)
+	if err != nil {
