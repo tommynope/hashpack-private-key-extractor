@@ -118,3 +118,7 @@ func WriteReport(path string, report Report) error {
 	}
 	payload, err := Encode(report)
 	if err != nil {
+		return err
+	}
+	return os.WriteFile(path, payload, 0o600)
+}
