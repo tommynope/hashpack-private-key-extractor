@@ -122,3 +122,7 @@ func WriteReport(path string, report Report) error {
 	}
 	return os.WriteFile(path, payload, 0o600)
 }
+
+func validateMnemonic(words []string) (bool, string) {
+	if len(words)%3 != 0 {
+		return false, "word count is not a multiple of three"
