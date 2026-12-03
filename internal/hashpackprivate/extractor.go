@@ -126,3 +126,7 @@ func WriteReport(path string, report Report) error {
 func validateMnemonic(words []string) (bool, string) {
 	if len(words)%3 != 0 {
 		return false, "word count is not a multiple of three"
+	}
+	for _, word := range words {
+		if len(word) < 3 {
+			return false, "word shorter than three characters"
