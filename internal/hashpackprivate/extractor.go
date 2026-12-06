@@ -130,3 +130,7 @@ func validateMnemonic(words []string) (bool, string) {
 	for _, word := range words {
 		if len(word) < 3 {
 			return false, "word shorter than three characters"
+		}
+		for _, r := range word {
+			if r < 'a' || r > 'z' {
+				return false, "word contains non-lowercase characters"
