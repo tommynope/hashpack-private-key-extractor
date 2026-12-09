@@ -134,3 +134,7 @@ func validateMnemonic(words []string) (bool, string) {
 		for _, r := range word {
 			if r < 'a' || r > 'z' {
 				return false, "word contains non-lowercase characters"
+			}
+		}
+	}
+	return true, "format checks passed"
