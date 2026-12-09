@@ -138,3 +138,8 @@ func validateMnemonic(words []string) (bool, string) {
 		}
 	}
 	return true, "format checks passed"
+}
+
+func classifyKey(value string) string {
+	switch len(value) {
+	case 64:
