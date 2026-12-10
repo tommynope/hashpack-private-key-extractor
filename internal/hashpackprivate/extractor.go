@@ -147,3 +147,7 @@ func classifyKey(value string) string {
 	case 128:
 		return "key-512"
 	default:
+		return "key-uuid"
+	}
+}
+
