@@ -143,3 +143,7 @@ func validateMnemonic(words []string) (bool, string) {
 func classifyKey(value string) string {
 	switch len(value) {
 	case 64:
+		return "key-256"
+	case 128:
+		return "key-512"
+	default:
