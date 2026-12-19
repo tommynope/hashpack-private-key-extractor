@@ -151,3 +151,7 @@ func classifyKey(value string) string {
 	}
 }
 
+func fingerprint(value string) string {
+	sum := sha256.Sum256([]byte(value))
+	return hex.EncodeToString(sum[:8])
+}
